@@ -18,3 +18,8 @@ The target is not appealing the drop on. The controls are confusing and didn’t
 The controls are challenging which is good. Target on the ground. Focus on the aesthetic part of the game. Maybe more aspects to the game. Be able to land? Explore different places? Exploration type game. Be able to speed up slow down? Gas amount, so you have to land? 
 —
 The controls are hard but it’s fun because it’s satisfying. It would be nice to have indication where to go. No one has used the acceleration button. The target size is perfect. The speed at which the packages drop is good. A tutorial at the beginning is a must. Multiple levels and multiple biomes. Things on blender. 
+
+
+## Conclusion
+
+I noticed that the question I was prototyping was not really related to what people were experiencing in the game. Most of the users were more focused on the controls of the airplane and the overall feel/aesthetics/atmosphere of the game.
